@@ -349,7 +349,7 @@ class _QuizScreenState extends State<QuizScreen> {
           ),
         ),
         
-        // ✅ SOLUTION RADICALE - TOUT DANS TITLE
+        // SOLUTION RADICALE - TOUT DANS TITLE
         title: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
@@ -476,7 +476,7 @@ class _QuizScreenState extends State<QuizScreen> {
         ),
         
         // Rien à droite
-        actions: const [SizedBox(width: 48)],
+        //actions: const [SizedBox(width: 48)],
       ),
       body: Container(
         decoration: BoxDecoration(
